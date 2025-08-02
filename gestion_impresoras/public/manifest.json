@@ -1,0 +1,21 @@
+{
+  "name": "Gestión de Impresoras",
+  "short_name": "GDI Impresoras",
+  "description": "Aplicación para la gestión y control de inventario de impresoras.",
+  "start_url": "/gestion_impresoras/public/login.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a253c",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

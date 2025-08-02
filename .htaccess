@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Si la petición es para la raíz del dominio, redirigir a la carpeta pública de la app
+RewriteRule ^$ /gestion_impresoras/public/ [L,R=301]
+
+# Si la petición es para algo DENTRO de la aplicación (pero no la raíz misma),
+# y el archivo o directorio NO existe directamente en la raíz,
+# entonces reescribimos la URL para buscarlo en la carpeta /gestion_impresoras/public/
+RewriteCond %{REQUEST_URI} !^/gestion_impresoras/public/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^gestion_impresoras/(.*)$ /gestion_impresoras/public/$1 [L,R=301]
